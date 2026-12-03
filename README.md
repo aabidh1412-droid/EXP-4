@@ -53,28 +53,31 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-<img width="930" height="347" alt="image" src="https://github.com/user-attachments/assets/ed089715-bc9a-47e6-babf-e3f4990c06cb" />
+<img width="1280" height="709" alt="image" src="https://github.com/user-attachments/assets/a3d8beb5-bd26-4ee4-bd70-83c30be42e2a" />
+
 
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
-<img width="921" height="282" alt="image" src="https://github.com/user-attachments/assets/f6292ffb-6882-4cb5-b1c1-0093e057aec7" />
+<img width="1280" height="613" alt="image" src="https://github.com/user-attachments/assets/67e125e7-8fd2-4dc6-b2aa-71656891fa33" />
 
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
-<img width="765" height="312" alt="image" src="https://github.com/user-attachments/assets/1339ca84-896e-4948-96c1-e01677f654b5" />
+<img width="1280" height="519" alt="image" src="https://github.com/user-attachments/assets/b9bf9863-684d-4c9d-b27d-34c33631ac9e" />
+
 
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
-<img width="736" height="247" alt="image" src="https://github.com/user-attachments/assets/74ebc804-8ced-4caa-8dcd-b309ef4ecf3f" />
+
+<img width="1280" height="579" alt="image" src="https://github.com/user-attachments/assets/a87ce7f4-f494-4203-9dbd-296b27aa641c" />
 
 
 **Figure 4:** Full wave bridge rectifier with filter
